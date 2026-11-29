@@ -1,0 +1,17 @@
+{
+  "FAudio.dll": {
+    "sha256": "6712e5affbd1ab0c4f819f0711e70c4a5b7ddbaee82b5c051b8a773c20261061",
+    "git_blob": "f44cbee31d10011272389a77a115ee3479488fcf",
+    "url": "https://raw.githubusercontent.com/ClassicUO/ClassicUO/ee79d7ebc1cc0e53ff84fe6cae17d389e2737f93/external/x64/FAudio.dll"
+  },
+  "FNA3D.dll": {
+    "sha256": "cc4fce4770c36b6f5b4897d883a87b7d30e61734726aa837527f07dc23cd5491",
+    "git_blob": "4770003e1e7279652fa482c443d2f7b96d708c66",
+    "url": "https://raw.githubusercontent.com/ClassicUO/ClassicUO/ee79d7ebc1cc0e53ff84fe6cae17d389e2737f93/external/x64/FNA3D.dll"
+  },
+  "SDL3.dll": {
+    "sha256": "eb46fbc3ceaf11a06ea4b9ea63f1783fbe8616018d70feb1711c68e1a6ab2e2e",
+    "git_blob": "8cc51de49e94438cfc9929dbaf89167b9bdafee0",
+    "url": "https://raw.githubusercontent.com/ClassicUO/ClassicUO/ee79d7ebc1cc0e53ff84fe6cae17d389e2737f93/external/x64/SDL3.dll"
+  }
+}

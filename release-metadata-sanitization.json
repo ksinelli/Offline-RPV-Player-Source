@@ -1,0 +1,22 @@
+[
+  {
+    "file": "cuo.dll",
+    "old_sha256": "03745b82dcbe0afd69dcab1bdbca4227cb32d91be86d572c30248fa3b44c324e",
+    "new_sha256": "db318ece61240c56894b05c330ee409ddcc880627e00d44837e3af9945588bce",
+    "offset": 1978024,
+    "length": 170,
+    "relative_pdb": "cuo.pdb",
+    "outside_range_identical": true,
+    "file_size_unchanged": true
+  },
+  {
+    "file": "FNA.dll",
+    "old_sha256": "67127f26fd5c4bae410fa92ef157d07dafddabf712249f6b16ba251f771326af",
+    "new_sha256": "aee6b4e46179bff0cd0848fbd1e32530719700b240dc3802bcb25024349820e9",
+    "offset": 1134588,
+    "length": 166,
+    "relative_pdb": "FNA.pdb",
+    "outside_range_identical": true,
+    "file_size_unchanged": true
+  }
+]

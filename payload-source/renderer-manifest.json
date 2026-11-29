@@ -1,0 +1,8 @@
+{
+  "replay_fidelity_revision": "v229",
+  "manifest": {
+    "cuo.dll": "db318ece61240c56894b05c330ee409ddcc880627e00d44837e3af9945588bce",
+    "cuo.runtimeconfig.json": "1301a591156e3fbbf5af50fdd7a25da595185cb9b3d13069ace44dec3ab104f8",
+    "cuo.deps.json": "482f128b3ddad8693bd350432305f1f2a584c7a09e7323afd4454d9d111c2b4c"
+  }
+}

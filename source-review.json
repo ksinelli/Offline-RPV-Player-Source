@@ -1,0 +1,85 @@
+{
+  "retained_renderer_snapshot_entries": 1502,
+  "omitted_entries": {
+    "external/FNA/lib/FAudio/utils/wavcommon/resources/snaredrum_forte.wav": {
+      "sha256": "6f4bafeadd1b62b2a1841a2619b7da3d67fe484e954a600a968be02927975842",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/FNA/lib/FAudio/utils/wavcommon/resources/snaredrum_forte_stereo.wav": {
+      "sha256": "383bcf444f169165bf5a31cb3581273014b9a364bfdb2b2afd0b84b70ffd1567",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/FNA/lib/FAudio/utils/wavcommon/resources/snaredrum_fortissimo.wav": {
+      "sha256": "5c3fadd3ddb64250e08f40315616c40df6a745ce285b1749c5bfc8b488e64d78",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/FNA/lib/FAudio/utils/wavcommon/resources/snaredrum_fortissimo_stereo.wav": {
+      "sha256": "e8e6a635421eece14cb08a63b20851aa5cddd8d24ea45f6f7b5fea3ea79a6337",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/FNA/lib/FAudio/utils/wavcommon/resources/snaredrum_mezzoforte.wav": {
+      "sha256": "3434d3949a38f530b19a53345076152138a8705baf85c380c384abf7f5a3dc51",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/FNA/lib/FAudio/utils/wavcommon/resources/snaredrum_mezzoforte_stereo.wav": {
+      "sha256": "da4551c1ada7c64e3306851c3e4cbaeb20c724b968630821aa4a59eb2458090d",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/FileEmbed/EmbedExample/Capture.PNG": {
+      "sha256": "619aac7b21600f21f9fcc398fde5bbdb2fb639b6bb075e610fb7426b302f75cc",
+      "reason": "Upstream sample or documentation image, not Windows client build input"
+    },
+    "external/FileEmbed/FileEmbedTests/Capture.PNG": {
+      "sha256": "619aac7b21600f21f9fcc398fde5bbdb2fb639b6bb075e610fb7426b302f75cc",
+      "reason": "Upstream sample or documentation image, not Windows client build input"
+    },
+    "external/MP3Sharp/Images/MP3SharpHeader.png": {
+      "sha256": "cd72fa1294564281f407b9c30993213241cd09d7f2a500e4d6148b90dffbbc41",
+      "reason": "Upstream sample or documentation image, not Windows client build input"
+    },
+    "external/MP3Sharp/MP3Sharp.UnitTests/sample.mp3": {
+      "sha256": "dcfc53dc474ba19dd99858a9535c58c7868ebd94ec4712bd77e14fffd7981a05",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/MP3Sharp/XNA4Sample/sample.mp3": {
+      "sha256": "dcfc53dc474ba19dd99858a9535c58c7868ebd94ec4712bd77e14fffd7981a05",
+      "reason": "Unrelated upstream sample/test audio, not part of Windows client build"
+    },
+    "external/lib64/libFAudio.so.0": {
+      "sha256": "53be77a3c7ea0e1d3f14514ca5f32b33a97fb2f1a9f63ca4008994e35835fb48",
+      "reason": "Unrelated precompiled non-Windows binary"
+    },
+    "external/lib64/libFNA3D.so.0": {
+      "sha256": "b159f39a4f06503e8696b76842ce4e1846d6597c9b9a4bea74512370663b0b27",
+      "reason": "Unrelated precompiled non-Windows binary"
+    },
+    "external/lib64/libSDL3.so.0": {
+      "sha256": "86be683b22a366b058fee7e6c9847f9d96f7f66bb521825f67b27ee3089601f2",
+      "reason": "Unrelated precompiled non-Windows binary"
+    },
+    "tools/monokickstart/ClassicUO.bin.osx": {
+      "sha256": "1696faacb4ac3d831c6941055d4cb41b2b6e7d4e7156eacbd2086e1b8e36473f",
+      "reason": "Unrelated precompiled non-Windows binary"
+    },
+    "tools/monokickstart/ClassicUO.bin.x86_64": {
+      "sha256": "0e69e1b66b01f2e9308324a538e850a4bd3987b8da362cd0acab2e9fbcae0811",
+      "reason": "Unrelated precompiled non-Windows binary"
+    },
+    "tools/monokickstart/ClassicUO.bin.x86_64.debug": {
+      "sha256": "7850f88c4fafb460d5142fd1b978ece6aa05768a04ad8bf8dee2f984df6d95f4",
+      "reason": "Unrelated precompiled non-Windows binary"
+    }
+  },
+  "scope": "Windows renderer build source; retained source code and resources unchanged; one historical status JSON record has relative path metadata",
+  "remaining": "Embedded upstream icon, background, prebuilt font atlases and shader resources retained as Windows compilation inputs under upstream repository notices; independent asset-origin review incomplete. No proprietary game data intentionally included. Full rebuild of pruned snapshot not performed.",
+  "metadata_redaction": {
+    "file": "RPV_OFFLINE_PATCH_STATUS.json",
+    "original_sha256": "69fd3d3830bea5e6f481bf02296e934d3cd53f7470c5fd438f48232a2581671f",
+    "redacted_sha256": "f5d9bc238e5a940877af094b236ad1518ee7464d1c579720e6cb8515e87f74be",
+    "fields": [
+      "validated_source",
+      "output"
+    ],
+    "executable_source_changed": false
+  }
+}

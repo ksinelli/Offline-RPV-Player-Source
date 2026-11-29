@@ -1,0 +1,20 @@
+{
+  "source_revision": "e64af846c430b38936727de8a52f573ccf3f13fe",
+  "source_url": "https://github.com/andreakarasho/MP3Sharp.git",
+  "source_zip_sha256": "42a61cdb97a7f1f25312b2df7a76142404480181894d81699c91b64e31d5e8ad",
+  "library_sha256": "bb1f3980c74845aadebb99ec5ec4f46b16d29ea08bd04666cd0daaab0ca3812d",
+  "library_metadata": [
+    "MP3Sharp/1.0.0"
+  ],
+  "installer_sha256": "fd51cde699034f268a7fa6c69d091c7a6dbb7af5dc8c717150fd55e477b53105",
+  "notice_evidence": {
+    "packaged_sha256": "ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9",
+    "source_sha256": "ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9",
+    "normalized_text_sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "exact_bytes_equal": true,
+    "normalization": "CRLF to LF only"
+  },
+  "license": "LGPL-3.0-only (observed source header; full review pending)",
+  "scope": "Exact pinned upstream archive and actual packaged identity; not independent bitwise rebuild or legal clearance",
+  "public_distribution_approved": false
+}

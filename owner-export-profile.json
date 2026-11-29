@@ -1,0 +1,54 @@
+{
+  "mode": "fast",
+  "renderer_sha256": "03745b82dcbe0afd69dcab1bdbca4227cb32d91be86d572c30248fa3b44c324e",
+  "profiles": [
+    {
+      "spec": {
+        "start_ms": 314000,
+        "end_ms": 390000,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "quality": "full-color"
+      },
+      "supervisor_elapsed_ms": 39035.03450000062,
+      "output_bytes": 108202104,
+      "native": {
+        "schema": 1,
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "frames": 2280,
+        "updates": 105301,
+        "draws": 2340,
+        "preroll_draws": 60,
+        "preroll_skipped_draws": 9360,
+        "full_preroll_reference": false,
+        "worker_ms": 37275.5255,
+        "update_interval_ms": 15800.955,
+        "composition_cpu_ms": 4503.6074,
+        "gpu_readback_ms": 5438.101,
+        "rgba_copy_ms": 0.0781,
+        "pixel_path": "direct-rgb0",
+        "pipe_write_ms": 7484.9317,
+        "encoder_start_ms": 12.7307,
+        "encoder_finalize_ms": 217.1372,
+        "other_ms": 3817.9844
+      },
+      "encoder": {
+        "schema": 1,
+        "frames": 2280,
+        "read_ms": 20768.865799847845,
+        "submit_ms": 2743.256900081178,
+        "finalize_ms": 209.89019999979064,
+        "elapsed_ms": 23729.847699996753
+      },
+      "audio_mux_ms": 613.2663999997021,
+      "notes": [
+        "Native stage times are exclusive main-thread intervals, not GPU utilization.",
+        "Update interval includes framework scheduling; readback can include queued GPU rendering.",
+        "Pipe timings include transfer and backpressure; encoder times overlap native wall time and must not be added."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "upstream_revision": "e64af846c430b38936727de8a52f573ccf3f13fe",
+  "original_archive_sha256": "42a61cdb97a7f1f25312b2df7a76142404480181894d81699c91b64e31d5e8ad",
+  "library_source_archive_sha256": "13bab55a976b72cd0306bac89e738fc6ae24a13a684978d3570dbc6217c07333",
+  "library_files": 50,
+  "excluded": "upstream examples, tests and sample media; all library source and build props retained",
+  "original_source_url": "https://github.com/andreakarasho/MP3Sharp/tree/e64af846c430b38936727de8a52f573ccf3f13fe"
+}

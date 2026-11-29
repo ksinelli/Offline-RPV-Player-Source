@@ -1,0 +1,27 @@
+Offline RPV Player 1.0.0-beta.4 (renderer revision v229)
+Original project contributions: GNU GPL version 3 only. See LICENSE.txt.
+
+Third-party source and terms are separate. This application uses ClassicUO
+(BSD 2-Clause), FNA and its bindings (original notices in renderer/licenses),
+MP3Sharp (GNU LGPLv3), modified zlib (zlib license), and an FFmpeg/x264 encoder
+(GPL configuration; full notices in ffmpeg/licenses). Go notices are retained.
+The OrionUO reference is MIT; its notice is in renderer/licenses/OrionUO.
+
+The matching source package for this release is
+Offline_RPV_Player_1.0.0-beta.4_Source.zip. It must be offered alongside setup
+at the same release page at no additional charge. It contains application and
+installer source, pinned renderer reconstruction, dependency source materials,
+license notices and build instructions. Do not mirror the installer alone.
+
+MP3Sharp is a separate replaceable managed library. You may modify the library
+and reverse engineer the combined work for debugging those modifications. Close
+all player processes, back up renderer/MP3Sharp.dll, and replace it with a
+compatible .NET build of your modified MP3Sharp source using the same assembly
+identity/API. The launcher does not hash this library. No signature check is
+imposed on the replacement. The uninstall procedure preserves modified files.
+See renderer/licenses/submodules/external/MP3Sharp/license.txt and LICENSE.txt.
+
+Python, .NET, NumPy, Pillow and three native graphics/audio libraries are not
+bundled in setup. Follow their original publishers' terms when obtaining them.
+No original Ultima Online game assets or personal recordings are included.
+This project is unofficial and not affiliated with Ultima Online, Razor or ClassicUO.

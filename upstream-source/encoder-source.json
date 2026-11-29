@@ -1,0 +1,30 @@
+{
+  "ffmpeg_sha256": "8a728a9b34d2e65761241150650dfa7ecfe122e30a441857d1b19b1ada8c5e15",
+  "source_revision": "74e4393595cf2b5857f0da925c4e0dd74ea306e5",
+  "x264_revision": "b35605ace3ddf7c1a5d67a2eb553f034aef41d55",
+  "build_recipe": "source-materials/build_encoder_audio.sh",
+  "license_expression": "GPL-3.0-or-later",
+  "source_archive_name": "encoder-corresponding-source.zip",
+  "source_archive_sha256": "129d200b121761e4ae40719ecb543494e4fe9e453ef4bfae34d9db6944d3d128",
+  "source_material_sha256": {
+    "COPYING.GPLv2": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+    "COPYING.GPLv3": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "COPYING.LGPLv2.1": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",
+    "COPYING.LGPLv3": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "LICENSE.md": "e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8",
+    "SOURCE_SHA256SUMS.txt": "b4bcf4d5a694380e6620e049ce57d9f742a0879455e113d8333591caf9e52f95",
+    "build_encoder_audio.sh": "a76fe5cdd1b4b29630145f82c569e1f05c4304eef55be47aed0e7c2dd872ebcf",
+    "config.log": "1cef9080f07021277f34866bd1f508f98ede40fad673b1c8ab282f051228fa07",
+    "config.mak": "64d849c51efb3232257f209274f56b5662d93ff31b9f11e6f2c74100a9d42308",
+    "ffmpeg-74e4393595cf2b5857f0da925c4e0dd74ea306e5.tar.gz": "ee2973b2c01f0cbcf9833d8fdbfa3341d55a5d4309d050f53cef3c7aaa12471a",
+    "ffmpeg-config.log": "e24a260b6e03598ad20fc488f9976633bfc7c21c526464a1068061e02ee3ea2d",
+    "ffmpeg-config.mak": "f63507cbfd7ff95cdebd2735e5173b69f6950471a00aef81c6957c666391b4f0",
+    "toolchain.txt": "362faa3784541f6a6cb96a58884e57d953f766390fab6c763a746007a1e9dbc4",
+    "windows-imports.txt": "377b8f51277b1910ccea87254a83c5e5bcbeaf3e84e3708cbc2b0eb843facb7f",
+    "x264-COPYING": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670",
+    "x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz": "1f821a7d4af1b45de110ac90092f5963ec3cfe5bfd111fa3066ac0c09d03a738"
+  },
+  "windows_smoke_report_sha256": "675aece56b75d7e0ec1b9fbcfbd85f92ef7a44611081343ec309760b741c0ff7",
+  "manual_review_required": true,
+  "public_distribution_approved": false
+}

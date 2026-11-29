@@ -1,0 +1,85 @@
+{
+  "exe_sha256": "8a728a9b34d2e65761241150650dfa7ecfe122e30a441857d1b19b1ada8c5e15",
+  "results": [
+    {
+      "quality": "standard",
+      "start_ms": 0,
+      "end_ms": 1000,
+      "video_packets": 30,
+      "video_packet_hashes_identical": true,
+      "input_samples": 44100,
+      "decoded_samples": 44100,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "standard",
+      "start_ms": 137,
+      "end_ms": 1234,
+      "video_packets": 33,
+      "video_packet_hashes_identical": true,
+      "input_samples": 48378,
+      "decoded_samples": 48378,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "sharp",
+      "start_ms": 0,
+      "end_ms": 1000,
+      "video_packets": 30,
+      "video_packet_hashes_identical": true,
+      "input_samples": 44100,
+      "decoded_samples": 44100,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "sharp",
+      "start_ms": 137,
+      "end_ms": 1234,
+      "video_packets": 33,
+      "video_packet_hashes_identical": true,
+      "input_samples": 48378,
+      "decoded_samples": 48378,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "extra-sharp",
+      "start_ms": 0,
+      "end_ms": 1000,
+      "video_packets": 30,
+      "video_packet_hashes_identical": true,
+      "input_samples": 44100,
+      "decoded_samples": 44100,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "extra-sharp",
+      "start_ms": 137,
+      "end_ms": 1234,
+      "video_packets": 33,
+      "video_packet_hashes_identical": true,
+      "input_samples": 48378,
+      "decoded_samples": 48378,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "full-color",
+      "start_ms": 0,
+      "end_ms": 1000,
+      "video_packets": 30,
+      "video_packet_hashes_identical": true,
+      "input_samples": 44100,
+      "decoded_samples": 44100,
+      "peak": 0.1504867970943451
+    },
+    {
+      "quality": "full-color",
+      "start_ms": 137,
+      "end_ms": 1234,
+      "video_packets": 33,
+      "video_packet_hashes_identical": true,
+      "input_samples": 48378,
+      "decoded_samples": 48378,
+      "peak": 0.1504867970943451
+    }
+  ]
+}

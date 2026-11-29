@@ -1,0 +1,59 @@
+{
+  "public_distribution_approved": false,
+  "pinned_classicuo": "ee79d7ebc1cc0e53ff84fe6cae17d389e2737f93",
+  "submodule_status": [
+    " ed62a28d91c6dcacc113b80d96570ae1f9600e03 external/FNA (25.09)",
+    " 8a87fdc9242a7b507cf5c96c539334a1760c1ec7 external/FNA/lib/FAudio (25.09)",
+    " 929e8a3187be80bce3a704159e9c12edcfba2476 external/FNA/lib/FNA3D (25.09)",
+    " 93d9d45e6d645150195ea1a74a1654e4a1542c52 external/FNA/lib/FNA3D/MojoShader (93d9d45)",
+    " 1eb20e5c690aee9a5188ba9cf06207295c51d935 external/FNA/lib/SDL2-CS (B1-325-g1eb20e5)",
+    " e26a111c1b90301e37475a4dfb6f5ce47447d677 external/FNA/lib/SDL3-CS (e26a111)",
+    " 4a5de86071999cae701e4a57eac03af4cd6f767b external/FNA/lib/Theorafile (4a5de86)",
+    " 941fe67e520bb993d209bc46680b7ba4cb075471 external/FileEmbed (heads/master)",
+    " e64af846c430b38936727de8a52f573ccf3f13fe external/MP3Sharp (e64af84)"
+  ],
+  "renderer_binaries_sha256": {
+    "ClassicUO.Assets.dll": "84f10c27006205c4b47b6ece94f735894eb437756b92651d8f83282304ede45a",
+    "ClassicUO.IO.dll": "9a25331b6dbfc0cdf0b82b99ff2fac83c2e2285bc76ba66e0ea37852b22b244f",
+    "ClassicUO.Renderer.dll": "f3043a7071dddaff664b6a967043d4a73f77c597a7d3cb2be4d5747a50886daa",
+    "ClassicUO.Utility.dll": "def073ab498297920758aed0b243a031c6d3c474eb3e907fe83824fcad4a0944",
+    "cuo.dll": "8cbfc6f0f2b2f3d7efa67414ae32e992c4fddbdbc4b6c670e04e877e96398528",
+    "FAudio.dll": "6712e5affbd1ab0c4f819f0711e70c4a5b7ddbaee82b5c051b8a773c20261061",
+    "FNA.dll": "24c22ae897badb1bc7ddb821da1a3a3eb05d0bcd8566cd1c38f6ed2ba1b15e72",
+    "FNA3D.dll": "cc4fce4770c36b6f5b4897d883a87b7d30e61734726aa837527f07dc23cd5491",
+    "MP3Sharp.dll": "bb1f3980c74845aadebb99ec5ec4f46b16d29ea08bd04666cd0daaab0ca3812d",
+    "SDL3.dll": "eb46fbc3ceaf11a06ea4b9ea63f1783fbe8616018d70feb1711c68e1a6ab2e2e",
+    "zlib.dll": "f3cb2638835ee7db9d357d077cd06a27bec764090e7b2eeb98d43aca9100e3b7"
+  },
+  "go_version": "go version go1.23.2 linux/amd64",
+  "nuget_packages": {},
+  "notice_sha256": {
+    "ClassicUO/LICENSE.md": "e75143fa0059d2c6cd19363a38eb46b2d0ff158f9d21623ff9fe1e914d4dab46",
+    "submodules/external/FNA/licenses/LICENSE": "d3e496042467ae7a3e9c273b36b865c96df062761d9b24fab79a5baa7f5f3b22",
+    "submodules/external/FNA/src/Graphics/Effect/StockEffects/LICENSE": "d87f0e107a8e89a45264ece4853ab34cee94f46f2d5e5b64d8cd91f8f2157ba8",
+    "submodules/external/FNA/lib/FAudio/LICENSE": "97e449932a800921e116105fb56353899dba5ebed41c5decf29afe8c5ad0af80",
+    "submodules/external/FNA/lib/FAudio/csharp/LICENSE": "95941c53800fdeada063415280a48241fa5607059568c2ffa9d15ed2b44b5fb7",
+    "submodules/external/FNA/lib/FNA3D/LICENSE": "514466da73aadd11a5c6bf7a9378eaa52785905dd8b651f286bfd0fa44052388",
+    "submodules/external/FNA/lib/FNA3D/MojoShader/LICENSE.txt": "84850ae1d2eb35d696e7dd41559514aad540ffaa4cd14708540e5bcdef63b345",
+    "submodules/external/FNA/lib/SDL2-CS/LICENSE": "0818e38ea90535727d7a1e91ddc68f3eed619ac4d3a79f1544d0386e8ae12eb5",
+    "submodules/external/FNA/lib/SDL3-CS/LICENSE": "d01e3499036ef4a8102d93940c986f11e9f176d75d105f380c9140934576941b",
+    "submodules/external/FNA/lib/Theorafile/csharp/LICENSE": "fcb186740dbdbde8fb837d65ef56dcbf0405b56030955193515b093b35ce9057",
+    "submodules/external/FNA/lib/Theorafile/licenses/LICENSE": "e44eaae01f38c2fbcd8195eb58a6a4b98ed3e6516bcc7f5d70477643f3ceceb9",
+    "submodules/external/FileEmbed/LICENSE.txt": "21266acac0c267a64297af516a2a742976f2c9d40e286c7377c8c26f53b46f79",
+    "submodules/external/MP3Sharp/license.txt": "ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9",
+    "SDL3-core/LICENSE.txt": "6b8da877f518bae3e261b2613754cc97e916f20001c5499b4cea6680ac6d1e1b",
+    "Go-toolchain/LICENSE": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "Go-toolchain/PATENTS": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc",
+    "zlib/LICENSE": "439c75ab12b340c5362b9d4b08ff05ec3a4d0eb7667a6fff49a9b16d8795c78e",
+    "zlib/source-evidence.json": "5a0fd93e746273dec015acb7af67f3325f32dbb0bad23bccc3d4a1e03f334c79",
+    "zlib/zlib-CVE-2026-85091.patch": "62a08d299c4ba954f36215458264b75ab1ed0d089c4c6c91f83d723a87fceff8"
+  },
+  "remaining": [
+    "Native DLL provenance and transitive notices",
+    "NuGet license grant and notice review",
+    "Complete source and redistribution review",
+    "Rebuilt DLL runtime verification; original other renderer binaries retained",
+    "External .NET runtime candidate; no bundled Microsoft runtime",
+    "v225 seek pose and sound correction DLL built on owner Windows machine; runtime acceptance outstanding"
+  ]
+}
