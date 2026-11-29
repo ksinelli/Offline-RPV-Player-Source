@@ -8,7 +8,6 @@ import (
 	"fmt"
 	"io"
 	"os"
-	"os/exec"
 	"path/filepath"
 	"strings"
 	"syscall"
@@ -35,10 +34,20 @@ func install() error {
 		return e
 	}
 	defer func() { unlock() }()
-	if _, e := os.Stat(dest); !os.IsNotExist(e) {
-		return fmt.Errorf("Destination already exists; it was not overwritten.\n%s", dest)
+	// Existing version may be resumed without replacing any installed file.
+	for _, candidate := range []string{dest, filepath.Join(os.Getenv("LOCALAPPDATA"), "Offline RPV Player 1.0.0")} {
+		if _, err := os.Lstat(candidate); err == nil {
+			if err = verifyExisting(candidate); err != nil {
+				return err
+			}
+			unlock()
+			unlock = func() {}
+			return prepareAndLaunch(candidate)
+		} else if !os.IsNotExist(err) {
+			return err
+		}
 	}
-	if dialog("Install Offline RPV Player 1.0.0 to:\n"+dest+"\n\nExisting player versions will not be changed. Game assets are not included. Use an existing standard 64-bit Python 3.13, 3.14 or 3.15 with Tcl/Tk and pip. Install Python only if none is compatible. Microsoft .NET 10 x64 Runtime is also required. After setup, run Prepare_Runtime.cmd in the installation folder.", 0x21) != 1 {
+	if dialog("Install Offline RPV Player 1.0.0 to:\n"+dest+"\n\nExisting player versions will not be changed. Game assets are not included. Use an existing standard 64-bit Python 3.13, 3.14 or 3.15 with Tcl/Tk and pip. Install Python only if none is compatible. Microsoft .NET 10 x64 Runtime is also required. Setup prepares the required pinned runtime packages automatically with your permission, then launches the player.", 0x21) != 1 {
 		return nil
 	}
 	exe, e := os.Executable()
@@ -147,12 +156,7 @@ func install() error {
 	}
 	unlock()
 	unlock = func() {}
-	if dialog("Installed successfully.\n"+dest+"\n\nRun Prepare_Runtime.cmd in that folder before launching. Open the installation folder now?", 0x24) == 6 {
-		cmd := exec.Command(filepath.Join(os.Getenv("SystemRoot"), "explorer.exe"), dest)
-		cmd.Dir = dest
-		return cmd.Start()
-	}
-	return nil
+	return prepareAndLaunch(dest)
 }
 func main() {
 	if e := install(); e != nil {

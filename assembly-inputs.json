@@ -220,7 +220,7 @@
     "renderer/licenses/zlib/LICENSE": "439c75ab12b340c5362b9d4b08ff05ec3a4d0eb7667a6fff49a9b16d8795c78e",
     "renderer/licenses/zlib/source-evidence.json": "5a0fd93e746273dec015acb7af67f3325f32dbb0bad23bccc3d4a1e03f334c79",
     "renderer/licenses/zlib/zlib-CVE-2026-85091.patch": "62a08d299c4ba954f36215458264b75ab1ed0d089c4c6c91f83d723a87fceff8",
-    "renderer-manifest.json": "2b7863f0b304c7c3939c7c4abdeea79da3dd554ce6bb4924f419ef49e67e6436",
+    "renderer-manifest.json": "e9ef4d5665dfa1b7f4edee34e2db51db31cabb816fd90d621f77a7e8f50a88c7",
     "replay/OfflineAnimationBudgetV217.cs": "9de531a876f15c4a9fe6db5bb749cc14739027ca67221cb8d89a6336d2059769",
     "replay/OfflineExportGumpsV210.cs": "1695058361f09cae55d2a8fd182c8d5e0269428dcf70333836c07c3ab3a6c60e",
     "replay/OfflineItemNameV218.cs": "72f04b3d28202d330a05d32ae2d49f688fb8cd07f402b685f260611579699a81",
@@ -317,6 +317,6 @@
     "Offline_RPV_Player.exe": "ab6ceab286a098bbaaad1119e78f5a6d797de67cf84962d4b48d17a6e3412873",
     "Uninstall.exe": "b54ae3c773f2f240c10a76f5478ae3bc378cc1f5f76362c974251af147e70b7a"
   },
-  "setup_stub_sha256": "64ec629fef299f961963db5ba98df34b3b53ef3e0ca4b9e8e4ff9b25bbfe5356",
+  "setup_stub_sha256": "4eb4bf60c80f3592f85e53427754a4a40f66102e2f1036b5d49d103146234d19",
   "payload_count": 306
 }

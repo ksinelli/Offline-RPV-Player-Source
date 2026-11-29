@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "setup_sha256": "1b0f62e4a5ea51a9187bb79f14ed0715c1c7fdebd771d6204ae6f996c3768d18",
-  "setup_bytes": 11007323,
+  "setup_sha256": "1a6e01c6918ca8149763f89aef531386a2220807e8c4eac1c04f7ffd49a117df",
+  "setup_bytes": 11045236,
   "payload_count": 306,
   "wrapper_reference_matches": 3,
   "windows_encoder_smoke_passed": 8,
@@ -14,7 +14,7 @@
   "integrated_audio_tests": 2,
   "integrated_audio_scenarios": 8,
   "provisioning_tests": 9,
-  "go_safety_tests": 7,
+  "go_safety_tests": 8,
   "owner_beta2_and_separate_v226_lab_accepted": true,
   "integrated_beta3_windows_accepted": true,
   "public_distribution_approved": false,
@@ -31,7 +31,7 @@
     "renderer/cuo.dll",
     "release-manifest.json"
   ],
-  "versioned_release_windows_accepted": false,
+  "versioned_release_windows_accepted": true,
   "versioned_release_changes": [
     "Offline_RPV_Player.exe",
     "Prepare_Runtime.cmd",
@@ -42,5 +42,10 @@
     "provision_runtime.py",
     "replay/native_trial_v168.py"
   ],
-  "versioned_release_note": "Same v229 renderer and encoder as beta.4 privacy repack. Version-specific paths, wrappers and notices changed; prior functional testing does not constitute Windows validation of this exact installer."
+  "versioned_release_note": "Same v229 renderer and encoder as beta.4 privacy repack. Version-specific paths, wrappers and notices changed; prior functional testing does not constitute Windows validation of this exact installer.",
+  "owner_final_repair_launch_playback_accepted": true,
+  "owner_final_repair_acceptance": "Owner confirmed the corrected setup worked and Pink Wizard replay played. No final-package export or clean-machine test reported.",
+  "one_click_setup": true,
+  "renderer_gate_legacy_token": "v213-layout-preferences",
+  "renderer_version": "v229"
 }

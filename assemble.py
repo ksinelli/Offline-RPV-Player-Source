@@ -29,7 +29,7 @@ def assemble(dependencies, output):
     with tempfile.TemporaryDirectory() as td:
         temp=Path(td)
         for name,src in [('setup.exe','installer.go'),('Offline_RPV_Player.exe','release_runtime.go'),('Uninstall.exe','uninstaller.go')]:
-            subprocess.run([go,'build','-trimpath','-ldflags=-H=windowsgui -s -w','-o',str(temp/name),src,'install_windows.go','install_safety.go'],cwd=ROOT/'installer',env=env,check=True)
+            subprocess.run([go,'build','-trimpath','-ldflags=-H=windowsgui -s -w','-o',str(temp/name),src,'install_windows.go','install_safety.go',*(['automatic_runtime.go','repair_manifest.go'] if src=='installer.go' else [])],cwd=ROOT/'installer',env=env,check=True)
         for name in m['wrapper_reference_hashes']:files[name]=temp/name
         result={n:sha(p) for n,p in sorted(files.items())}
         if len(result)!=m['payload_count']:raise ValueError('Unexpected payload count')

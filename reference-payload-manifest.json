@@ -198,7 +198,7 @@
   "installed.json": "6368afa7f9782ff24fa27e11da775d4d9e91c3337e49b40e7915b48533129238",
   "native-dependencies.json": "441b81d64f9c72078de0f908a480cb9b9315dd6f9fcde5bada4fc46539c1cdca",
   "provision_runtime.py": "5c3762cb87bdeb7f6cf872c706f33cb685ec176c03a76b202039b9d9a16ab26b",
-  "renderer-manifest.json": "2b7863f0b304c7c3939c7c4abdeea79da3dd554ce6bb4924f419ef49e67e6436",
+  "renderer-manifest.json": "e9ef4d5665dfa1b7f4edee34e2db51db31cabb816fd90d621f77a7e8f50a88c7",
   "renderer/ClassicUO.Assets.dll": "84f10c27006205c4b47b6ece94f735894eb437756b92651d8f83282304ede45a",
   "renderer/ClassicUO.IO.dll": "9a25331b6dbfc0cdf0b82b99ff2fac83c2e2285bc76ba66e0ea37852b22b244f",
   "renderer/ClassicUO.Renderer.dll": "f3043a7071dddaff664b6a967043d4a73f77c597a7d3cb2be4d5747a50886daa",

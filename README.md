@@ -16,8 +16,8 @@ An unofficial, open-source Windows player for historical Ultima Online Razor pac
 
 1. Obtain the matching setup executable and source package from the [release page](https://github.com/ksinelli/Offline-RPV-Player-Source/releases). The installer is unsigned; verify its SHA-256 before running it.
 2. Have a standard x64 CPython 3.13, 3.14 or 3.15 installation (including Tcl/Tk and pip) and the [Microsoft .NET 10 x64 Runtime](https://dotnet.microsoft.com/download/dotnet/10.0). You only need one supported Python version. [Python downloads](https://www.python.org/downloads/windows/).
-3. Run setup, then `Prepare_Runtime.cmd` from the installation folder. This explicitly downloads pinned Python wheels and three hash-verified native dependencies; internet access is needed for this preparation.
-4. Launch the desktop shortcut. Choose your own local Ultima Online client data and an RPV recording. Playback is designed to work offline after preparation.
+3. Run setup and follow its prompts. It detects an existing compatible Python installation and, with your permission, automatically prepares pinned Python wheels and three hash-verified native dependencies, then launches the player. Internet access is needed for this preparation. No manual batch commands are required.
+4. Choose your own local Ultima Online client data and an RPV recording. Use the desktop or Start menu shortcut for subsequent launches. Playback is designed to work offline after preparation.
 
 ## Source and development
 
@@ -30,7 +30,7 @@ The project is an AI-assisted software engineering and preservation project: req
 - Compatibility varies across recordings, client versions and shards; missing original packet information may require reconstruction.
 - Exporting a late range requires earlier simulation and audio preparation, which can take time. One owner test exported a 76-second 1080p Full Color clip in about 39 seconds, including preparation. Hardware and recordings vary.
 - AAC is lossy. Native game audio capture was accepted by the owner, but exhaustive sample/visual parity comparisons have not been performed.
-- The installer is unsigned. The owner tested beta.4 on an existing Windows environment; the 1.0.0 package changes version-specific installation paths and metadata, not the renderer or export logic; clean-machine setup/uninstall and all supported Python versions have not been independently validated.
+- The installer is unsigned. The owner tested beta.4 on an existing Windows environment; the owner also successfully used the final 1.0.0 setup to repair an existing installation, launch the player and view a real RPV. Fresh-machine setup/uninstall, all supported Python versions, and final-package export have not been independently validated.
 
 ## Credits
 
