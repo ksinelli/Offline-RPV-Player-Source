@@ -10,7 +10,7 @@ echo It does not install another Python version or change your global packages.
 choice /M "Proceed with runtime preparation"
 if errorlevel 2 exit /b 1
 if not "%~1"=="" goto explicit
-set "RPV_EXISTING=%LOCALAPPDATA%\Offline RPV Player\release-1.0.0-beta.4-data\runtime\Scripts\python.exe"
+set "RPV_EXISTING=%LOCALAPPDATA%\Offline RPV Player\release-1.0.0-data\runtime\Scripts\python.exe"
 if exist "%RPV_EXISTING%" (
   "%RPV_EXISTING%" -I "%~dp0provision_runtime.py" --probe >nul 2>&1
   if not errorlevel 1 goto existing

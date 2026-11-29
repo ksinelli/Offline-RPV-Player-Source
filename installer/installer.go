@@ -17,7 +17,7 @@ import (
 
 func dialog(s string, flags uintptr) uintptr {
 	m, _ := syscall.UTF16PtrFromString(s)
-	t, _ := syscall.UTF16PtrFromString("Offline RPV Player — 1.0.0-beta.4")
+	t, _ := syscall.UTF16PtrFromString("Offline RPV Player — 1.0.0")
 	v, _, _ := syscall.NewLazyDLL("user32.dll").NewProc("MessageBoxW").Call(0, uintptr(unsafe.Pointer(m)), uintptr(unsafe.Pointer(t)), flags)
 	return v
 }
@@ -38,7 +38,7 @@ func install() error {
 	if _, e := os.Stat(dest); !os.IsNotExist(e) {
 		return fmt.Errorf("Destination already exists; it was not overwritten.\n%s", dest)
 	}
-	if dialog("Install Offline RPV Player 1.0.0-beta.4 to:\n"+dest+"\n\nExisting player versions will not be changed. Game assets are not included. Use an existing standard 64-bit Python 3.13, 3.14 or 3.15 with Tcl/Tk and pip. Install Python only if none is compatible. Microsoft .NET 10 x64 Runtime is also required. After setup, run Prepare_Runtime.cmd in the installation folder.", 0x21) != 1 {
+	if dialog("Install Offline RPV Player 1.0.0 to:\n"+dest+"\n\nExisting player versions will not be changed. Game assets are not included. Use an existing standard 64-bit Python 3.13, 3.14 or 3.15 with Tcl/Tk and pip. Install Python only if none is compatible. Microsoft .NET 10 x64 Runtime is also required. After setup, run Prepare_Runtime.cmd in the installation folder.", 0x21) != 1 {
 		return nil
 	}
 	exe, e := os.Executable()
@@ -91,7 +91,7 @@ func install() error {
 	if e = os.MkdirAll(base, 0700); e != nil {
 		return e
 	}
-	stage, e := os.MkdirTemp(base, "rc-1.0.0-beta.4-install-")
+	stage, e := os.MkdirTemp(base, "rc-1.0.0-install-")
 	if e != nil {
 		return e
 	}

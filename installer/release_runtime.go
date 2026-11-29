@@ -30,7 +30,7 @@ func run() error {
 	if local == "" {
 		return fmt.Errorf("LOCALAPPDATA unavailable")
 	}
-	data := filepath.Join(local, "Offline RPV Player", "release-1.0.0-beta.4-data")
+	data := filepath.Join(local, "Offline RPV Player", "release-1.0.0-data")
 	if e = os.MkdirAll(data, 0700); e != nil {
 		return e
 	}

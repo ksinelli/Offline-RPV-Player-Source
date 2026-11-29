@@ -1,4 +1,4 @@
-"""Assemble the 1.0.0-beta.4 installer from exact source payload and separately supplied dependency files."""
+"""Assemble the 1.0.0 installer from exact source payload and separately supplied dependency files."""
 import argparse, hashlib, json, os, shutil, subprocess, tempfile, zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent

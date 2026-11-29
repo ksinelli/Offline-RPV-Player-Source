@@ -1,11 +1,11 @@
-# Offline RPV Player — 1.0.0-beta.4 | Windows x64
+# Offline RPV Player — 1.0.0 | Windows x64
 
-This source tree corresponds to the assembled beta.4 release-review installer. The owner accepted beta.2 installation and playback under Python 3.15, visual MP4 export, and the separate v226 real-RPV audio export. The beta.3 integration defaults to the v226 native mixer capture during export and uses a single AAC-enabled encoder for both video and final audio mux. The bundled custom Windows encoder passed eight synthetic Windows encode/mux/readback scenarios. Do not substitute the previous video-only encoder. Interactive playback does not enable native mix capture.
+This source tree corresponds to the assembled 1.0.0 installer (derived from the beta.4 release-review package). The owner accepted beta.2 installation and playback under Python 3.15, visual MP4 export, and the separate v226 real-RPV audio export. The beta.3 integration defaults to the v226 native mixer capture during export and uses a single AAC-enabled encoder for both video and final audio mux. The bundled custom Windows encoder passed eight synthetic Windows encode/mux/readback scenarios. Do not substitute the previous video-only encoder. Interactive playback does not enable native mix capture.
 
 ## Staged source and binary inputs
 
 - `payload-source/`: exact installer payload source, notices, and configuration.
-- `installer/`: Windows setup, launcher and uninstaller sources, with a separate beta.4 install slot.
+- `installer/`: Windows setup, launcher and uninstaller sources, with a separate 1.0.0 install slot.
 - `renderer-build/`: original 194-file verified v229 reconstruction kit, including v225 seek fixes, v226 audio overlay, and v227–229 fast range/progress overlays. The kit retains the historical lab instructions and probe.
 - `upstream-source/v229-windows-renderer-source.zip`: exact collected v225 source with the v226–229 overlays reapplied and a fresh source manifest. It is a reconstruction, not independent proof of the exact compiled tree. Unrelated sample/test media and non-Windows binaries are omitted; required Windows build resources and upstream notices are retained. See source-review.json.
 - `accepted-renderer-sha256.json`: original hashes for the primary and FNA assemblies tested by the owner; release-metadata-sanitization.json maps these to the repackaged release DLLs, and their two configuration files.
@@ -16,7 +16,7 @@ This source tree corresponds to the assembled beta.4 release-review installer. T
 
 GitHub PR #4 and Actions run 46308414842 built the custom Windows encoder and passed the Windows smoke tests. The binary hash and report were verified, all 11,321 pinned upstream source files matched, and the earlier beta.3 installer passed independent reassembly. `upstream-source/encoder-corresponding-source.zip` contains the actual build recipe, source tarballs, license notices, toolchain/configuration evidence and smoke report. For offline rebuilding, extract this archive under `upstream-source/` and run `bash tools/build_encoder_audio_offline.sh /absolute/new/output`. The offline recipe passed shell syntax checking; the GitHub network-fetch build, not this offline variant, was compiled.
 
-Run `python assemble.py PATH_TO_BINARY_INPUTS OUTPUT.exe` with Go and Python installed and the exact binary inputs specified in `assembly-inputs.json`. The reconstruction kit can rebuild the renderer using .NET and pinned upstream source; build paths and compiler versions may cause hash differences. The matching input binaries, except separately provisioned runtime dependencies, are contained in the private test installer. This is not a claim that every dependency is bit-reproducible from source.
+Run `python assemble.py PATH_TO_BINARY_INPUTS OUTPUT.exe` with Go and Python installed and the exact binary inputs specified in `assembly-inputs.json`. The reconstruction kit can rebuild the renderer using .NET and pinned upstream source; build paths and compiler versions may cause hash differences. The matching input binaries, except separately provisioned runtime dependencies, can be extracted from the published self-extracting installer as a ZIP. This is not a claim that every dependency is bit-reproducible from source.
 
 ## Tests
 
@@ -26,11 +26,11 @@ Run `python assemble.py PATH_TO_BINARY_INPUTS OUTPUT.exe` with Go and Python ins
 - In `renderer-build/replay/`: `python -m unittest test_native_seek_ui_v222 test_native_seek_gumps_v223 test_native_seek_inventory_v224 test_native_seek_pose_sound_v225 test_audio_lab -v`.
 - `python renderer-build/rebuild_renderer.py --preflight`: reconstruction manifest check.
 
-The owner accepted beta.3 custom-range export, v228 speed and v229 progress presentation in isolated labs. The v229 test exported 76 seconds at 1080p/30 FPS Full Color in 39.04 seconds, with 9360 pre-range draws skipped. The owner reported successful beta.4 Windows smoke testing. The release-review repack changes only two CodeView PDB paths and the integrity manifest; the repack has not been Windows-tested. Real audio/visual parity against full pre-roll and clean-machine install/uninstall remain outstanding. AAC encoding is lossy. The exact native audio mix is captured at the audio device format and native mixer block granularity; this does not imply exact sample-for-sample reproduction of an arbitrary interactive run.
+The owner accepted beta.3 custom-range export, v228 speed and v229 progress presentation in isolated labs. The v229 test exported 76 seconds at 1080p/30 FPS Full Color in 39.04 seconds, with 9360 pre-range draws skipped. The owner reported successful beta.4 Windows smoke testing. The privacy repack changed only two CodeView PDB paths and the integrity manifests. The 1.0.0 package also changes version-specific wrappers, paths and notices; the final installer requires a separate Windows smoke test. Real audio/visual parity against full pre-roll and clean-machine install/uninstall remain outstanding. AAC encoding is lossy. The exact native audio mix is captured at the audio device format and native mixer block granularity; this does not imply exact sample-for-sample reproduction of an arbitrary interactive run.
 
 ## Distribution
 
-Original contributions are GPL-3.0-only; preserve applicable original third-party licenses. See THIRD_PARTY.md and the installed SOURCE_NOTICE.txt. This is a release-review candidate, not a legal clearance or confirmation of public distribution. Do not include proprietary game assets, private recordings or logs in a public release.
+Original contributions are GPL-3.0-only; preserve applicable original third-party licenses. See THIRD_PARTY.md and the installed SOURCE_NOTICE.txt. This source package is not a legal clearance; independent upstream asset provenance review remains incomplete. Do not include proprietary game assets, private recordings or logs in a public release.
 
 ## Privacy-preserving release metadata
 

@@ -1,4 +1,4 @@
-Offline RPV Player 1.0.0-beta.4 (renderer revision v229)
+Offline RPV Player 1.0.0 (renderer revision v229)
 Original project contributions: GNU GPL version 3 only. See LICENSE.txt.
 
 Third-party source and terms are separate. This application uses ClassicUO
@@ -8,7 +8,7 @@ MP3Sharp (GNU LGPLv3), modified zlib (zlib license), and an FFmpeg/x264 encoder
 The OrionUO reference is MIT; its notice is in renderer/licenses/OrionUO.
 
 The matching source package for this release is
-Offline_RPV_Player_1.0.0-beta.4_Source.zip. It must be offered alongside setup
+Offline_RPV_Player_1.0.0_Source.zip. It must be offered alongside setup
 at the same release page at no additional charge. It contains application and
 installer source, pinned renderer reconstruction, dependency source materials,
 license notices and build instructions. Do not mirror the installer alone.

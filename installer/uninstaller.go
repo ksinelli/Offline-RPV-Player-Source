@@ -14,7 +14,7 @@ import (
 
 func message(s string, flags uintptr) uintptr {
 	m, _ := syscall.UTF16PtrFromString(s)
-	t, _ := syscall.UTF16PtrFromString("Offline RPV Player — Uninstall 1.0.0-beta.4")
+	t, _ := syscall.UTF16PtrFromString("Offline RPV Player — Uninstall 1.0.0")
 	r, _, _ := syscall.NewLazyDLL("user32.dll").NewProc("MessageBoxW").Call(0, uintptr(unsafe.Pointer(m)), uintptr(unsafe.Pointer(t)), flags)
 	return r
 }
@@ -32,13 +32,13 @@ func uninstall() error {
 	}
 	if len(os.Args) == 1 {
 		if !strings.EqualFold(exe, filepath.Join(dest, "Uninstall.exe")) {
-			return fmt.Errorf("Run Uninstall.exe from the installed 1.0.0-beta.4 folder")
+			return fmt.Errorf("Run Uninstall.exe from the installed 1.0.0 folder")
 		}
-		if message("Remove Offline RPV Player 1.0.0-beta.4?\n\nRecorded videos, game assets, session data, older versions and modified or unknown files will be kept.", 0x24) != 6 {
+		if message("Remove Offline RPV Player 1.0.0?\n\nRecorded videos, game assets, session data, older versions and modified or unknown files will be kept.", 0x24) != 6 {
 			return nil
 		}
 		// Copy ourselves outside the installation so Windows allows removal of the original executable.
-		f, e := os.CreateTemp("", "rpv-1.0.0-beta.4-uninstall-*.exe")
+		f, e := os.CreateTemp("", "rpv-1.0.0-uninstall-*.exe")
 		if e != nil {
 			return e
 		}
@@ -63,7 +63,7 @@ func uninstall() error {
 		}
 		return nil
 	}
-	if len(os.Args) != 3 || os.Args[1] != "--cleanup" || !strings.HasPrefix(filepath.Base(exe), "rpv-1.0.0-beta.4-uninstall-") {
+	if len(os.Args) != 3 || os.Args[1] != "--cleanup" || !strings.HasPrefix(filepath.Base(exe), "rpv-1.0.0-uninstall-") {
 		return fmt.Errorf("Invalid uninstall invocation")
 	}
 	unlock, e := acquire()
@@ -105,7 +105,7 @@ func uninstall() error {
 		return e
 	}
 	if _, ok := m["Uninstall.exe"]; !ok {
-		return fmt.Errorf("Not a 1.0.0-beta.4 installation manifest")
+		return fmt.Errorf("Not a 1.0.0 installation manifest")
 	}
 	// Keep the original uninstaller available until payload removal and shell cleanup succeed.
 	u := m["Uninstall.exe"]
@@ -138,7 +138,7 @@ func uninstall() error {
 		return e
 	}
 	_ = os.Remove(dest)
-	msg := "Offline RPV Player 1.0.0-beta.4 was removed. Your recordings, game assets and separate session data were kept."
+	msg := "Offline RPV Player 1.0.0 was removed. Your recordings, game assets and separate session data were kept."
 	if _, e = os.Stat(dest); e == nil {
 		msg += "\n\nUnrecognized or changed files remain at:\n" + dest
 	}

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0-beta.4",
-  "setup_sha256": "92eeefab7ecdb27118eefe97435338d3b78ed49a1c35ab8c8af10bc9bdc691a7",
-  "setup_bytes": 11007297,
+  "version": "1.0.0",
+  "setup_sha256": "1b0f62e4a5ea51a9187bb79f14ed0715c1c7fdebd771d6204ae6f996c3768d18",
+  "setup_bytes": 11007323,
   "payload_count": 306,
   "wrapper_reference_matches": 3,
   "windows_encoder_smoke_passed": 8,
@@ -30,5 +30,17 @@
     "renderer/FNA.dll",
     "renderer/cuo.dll",
     "release-manifest.json"
-  ]
+  ],
+  "versioned_release_windows_accepted": false,
+  "versioned_release_changes": [
+    "Offline_RPV_Player.exe",
+    "Prepare_Runtime.cmd",
+    "README.txt",
+    "SOURCE_NOTICE.txt",
+    "Uninstall.exe",
+    "installed.json",
+    "provision_runtime.py",
+    "replay/native_trial_v168.py"
+  ],
+  "versioned_release_note": "Same v229 renderer and encoder as beta.4 privacy repack. Version-specific paths, wrappers and notices changed; prior functional testing does not constitute Windows validation of this exact installer."
 }

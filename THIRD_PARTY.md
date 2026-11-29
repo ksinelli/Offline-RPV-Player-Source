@@ -12,7 +12,7 @@ Original project contributions: GPL-3.0-only. Third-party licenses are not overr
 | Go | Go 1.23.2 standard toolchain; license and patent notice preserved. |
 | OrionUO | Historical behavioral reference; [MIT license](https://github.com/Hotride/OrionUO/blob/master/LICENSE) preserved. |
 | RunUO and Razor | Historical behavior/format references, not bundled server code. The two archived-Razor elevation research tools with uncertain provenance were excluded. Review remaining adapted material and preserve applicable original notices. |
-| Python, .NET, NumPy, Pillow, FAudio, FNA3D, SDL3 | Not redistributed in the candidate. Obtain separately as described in the installation instructions. Native download URLs and checksums are in `payload-source/native-dependencies.json`. |
+| Python, .NET, NumPy, Pillow, FAudio, FNA3D, SDL3 | Not redistributed in setup. Obtain separately as described in the installation instructions. Native download URLs and checksums are in `payload-source/native-dependencies.json`. |
 
 ## LGPL library replacement
 
@@ -24,4 +24,4 @@ The previous video-only encoder is deliberately absent. The AAC-enabled recipe, 
 
 ## Remaining review
 
-The Windows-focused v229 snapshot omits unrelated sample/test media and precompiled non-Windows binaries. Required upstream embedded icons, background, font atlases and shader resources are retained under the repository notices; independent asset-origin verification is incomplete. See source-review.json. The renderer source archive was independently reconstructed from the verified v225 upload and audio/range overlays, not extracted from the original v229 build folder. The owner accepted beta.4 on the existing Windows environment. The metadata-only release repack and clean-machine installation/uninstallation remain untested. This inventory is not a legal opinion or public distribution approval.
+The Windows-focused v229 snapshot omits unrelated sample/test media and precompiled non-Windows binaries. Required upstream embedded icons, background, font atlases and shader resources are retained under the repository notices; independent asset-origin verification is incomplete. See source-review.json. The renderer source archive was independently reconstructed from the verified v225 upload and audio/range overlays, not extracted from the original v229 build folder. The owner accepted beta.4 on the existing Windows environment. The 1.0.0 version-specific packaging and clean-machine installation/uninstallation require separate Windows validation. This inventory is not a legal opinion or public distribution approval.

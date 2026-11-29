@@ -14,7 +14,7 @@ APPROOT=Path(sys.argv[1]).resolve()
 PATCH=Path(sys.argv[2]).resolve()
 CS=Path(sys.argv[3]).resolve()
 PACKER=Path(sys.argv[4]).resolve()
-TESTROOT=Path(os.environ.get('LOCALAPPDATA',str(APPROOT)))/'Offline RPV Player'/'release-1.0.0-beta.4-data'
+TESTROOT=Path(os.environ.get('LOCALAPPDATA',str(APPROOT)))/'Offline RPV Player'/'release-1.0.0-data'
 if len(sys.argv)>5 and sys.argv[5]=='--preflight': TESTROOT=Path(sys.argv[8]).resolve()
 TESTROOT.mkdir(parents=True,exist_ok=True)
 APP=APPROOT/'app'

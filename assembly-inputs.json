@@ -1,9 +1,9 @@
 {
   "source_payload": {
     "LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-    "Prepare_Runtime.cmd": "3b29446ef7d6e5979d865e96aee2785aeee30ceafe2ea22f2587715fd15c17ab",
-    "README.txt": "3f1a88ea65b95a1d4dff656e360d63f346755c7917bc59d2825f464fc391072d",
-    "SOURCE_NOTICE.txt": "2c7dd1d7a35dcca44f1db6c26776738b5ae9b25c2ea16ed4152a3402cef46a1b",
+    "Prepare_Runtime.cmd": "0ec50f39ba19a43b8cc10cc51536143a015fd7e43d6274aa50061fcf32ee1bf9",
+    "README.txt": "5226e6d270a70d8ea2fe244a60dccedbd3af726b1bc1faffb990b5c5d508bf85",
+    "SOURCE_NOTICE.txt": "1d6a3dadfa3693608117c7984d08022aa00b6bd9a52ac5a8e6ec8a86ec081cfd",
     "app/Launch_ClassicUO_Playback_v120.py": "e62c1fee8cf93e461d9774493f8c6ee5941c5e9cd79b08bdb7a28ff2532acb6f",
     "app/OfflineVideoExportV157.cs": "8ddc2a4ac9574bdd41a3f05fb0c466f8c95ce60c21d4376c69e60908e590264f",
     "app/OfflineWorldSaveV158.cs": "175b8e04c904608e60ef3591d1e711e8ef27880b87652986ee2573411b420fc5",
@@ -193,9 +193,9 @@
     "ffmpeg/licenses/LICENSE.md": "e6dc72d5665a1ebd6dcc841de59278dad4ca77ecc47b03f1064a55c3e9ea8bb8",
     "ffmpeg/licenses/encoder-source.json": "2e53766fe2975177f4b16751bca3d09659e13ad20896928205c3bd05792614a9",
     "ffmpeg/licenses/x264-COPYING": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670",
-    "installed.json": "c524481b6a2fe8648eac7f272e4769562fd58b6ceca88798538d5b458f68afc9",
+    "installed.json": "6368afa7f9782ff24fa27e11da775d4d9e91c3337e49b40e7915b48533129238",
     "native-dependencies.json": "441b81d64f9c72078de0f908a480cb9b9315dd6f9fcde5bada4fc46539c1cdca",
-    "provision_runtime.py": "6d96fc65d8ebf97aab39f63a1bcbe0d254e3b0a9e597227e577228ad18418ef9",
+    "provision_runtime.py": "5c3762cb87bdeb7f6cf872c706f33cb685ec176c03a76b202039b9d9a16ab26b",
     "renderer/FNA.dll.config": "f4674782072a44aa0cfd9551e2d8e5b4adfae186373a5d66b67a6dab9a2d34e4",
     "renderer/cuo.deps.json": "482f128b3ddad8693bd350432305f1f2a584c7a09e7323afd4454d9d111c2b4c",
     "renderer/cuo.runtimeconfig.json": "1301a591156e3fbbf5af50fdd7a25da595185cb9b3d13069ace44dec3ab104f8",
@@ -276,7 +276,7 @@
     "replay/native_seek_text_v179.py": "0219bc1692ae00286f88d0774a09b73be4a5b415370461c61c4b6c10d90a730d",
     "replay/native_seek_visibility_v174.py": "c952f3d0c39ac407957a94a65ed852bd588b51f02c51f162fbe83794d5bb05d5",
     "replay/native_source_patch_v167.py": "7bbaa59f5f627796b6add84d8e511266b495f87603faf34852666cfda4ef0956",
-    "replay/native_trial_v168.py": "f95658ed2ab76fbe6b18df995fca592dc82f6f823967906664a3ff15e8b21b90",
+    "replay/native_trial_v168.py": "66c14fa0b99a6e736deef1986d65d8848d53e8d23c863b6c713298dff31aeeed",
     "replay/native_ui_compat_v197.py": "c708f3bca4ab9d06fde9c20a96a0d35c358f9a7f74b84cfc301518e8706bfcce",
     "replay/patch_seek_resume_v167.py": "21be0115936262cffcb7d67f411ea7116ede840e50e11588aa3fed9f92ad2f92",
     "replay/preferences_v213.py": "7fcd16c36d832582111a6ebf1919893c3e3f6342e418ef3f550dca94f903cdd1",
@@ -314,9 +314,9 @@
     "v229-windows-renderer-source.zip": "c2389411e6d7afce658c0e135808147e10929ebe92aa68bc60c2be0a6d63e916"
   },
   "wrapper_reference_hashes": {
-    "Offline_RPV_Player.exe": "40a4422d106fc6c24c3c1bc97583761fddfe266e44499c5a3f6250e76e573122",
-    "Uninstall.exe": "064e7ddc0a18ad5e05386a1bef29c17429c7215032e37af8d275c035826892d3"
+    "Offline_RPV_Player.exe": "ab6ceab286a098bbaaad1119e78f5a6d797de67cf84962d4b48d17a6e3412873",
+    "Uninstall.exe": "b54ae3c773f2f240c10a76f5478ae3bc378cc1f5f76362c974251af147e70b7a"
   },
-  "setup_stub_sha256": "898459c2486615d768867e8cdc150f40ed3cda4127937dbc26aaa5b7148bb6ab",
+  "setup_stub_sha256": "64ec629fef299f961963db5ba98df34b3b53ef3e0ca4b9e8e4ff9b25bbfe5356",
   "payload_count": 306
 }

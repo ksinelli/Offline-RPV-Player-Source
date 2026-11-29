@@ -55,7 +55,7 @@ def probe():
 def main():
     lock = probe()
     local=Path(os.environ['LOCALAPPDATA'])
-    runtime=local/'Offline RPV Player'/'release-1.0.0-beta.4-data'/'runtime'
+    runtime=local/'Offline RPV Player'/'release-1.0.0-data'/'runtime'
     runtime.parent.mkdir(parents=True,exist_ok=True)
     python=runtime/'Scripts'/'python.exe'
     if not python.is_file():

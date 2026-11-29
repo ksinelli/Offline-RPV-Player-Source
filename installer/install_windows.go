@@ -11,9 +11,9 @@ import (
 	"unsafe"
 )
 
-const versionSlot = "1.0.0-beta.4"
-const appTitle = "Offline RPV Player (1.0.0-beta.4)"
-const regKey = `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\OfflineRPVPlayer-1.0.0-beta.4`
+const versionSlot = "1.0.0"
+const appTitle = "Offline RPV Player (1.0.0)"
+const regKey = `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall\OfflineRPVPlayer-1.0.0`
 
 func installRoot() (string, error) {
 	local := os.Getenv("LOCALAPPDATA")
@@ -74,7 +74,7 @@ func register(dest string) error {
 	if hidden(systemExe("reg.exe"), "query", regKey).Run() == nil && !registeredHere(dest) {
 		return fmt.Errorf("A different installation is already registered")
 	}
-	vals := [][2]string{{"InstallLocation", dest}, {"DisplayName", appTitle}, {"DisplayVersion", "1.0.0-beta.4"}, {"Publisher", "Offline RPV Player"}, {"DisplayIcon", filepath.Join(dest, "Offline_RPV_Player.exe")}, {"UninstallString", `"` + filepath.Join(dest, "Uninstall.exe") + `"`}}
+	vals := [][2]string{{"InstallLocation", dest}, {"DisplayName", appTitle}, {"DisplayVersion", "1.0.0"}, {"Publisher", "Offline RPV Player"}, {"DisplayIcon", filepath.Join(dest, "Offline_RPV_Player.exe")}, {"UninstallString", `"` + filepath.Join(dest, "Uninstall.exe") + `"`}}
 	for _, v := range vals {
 		if e := reg("add", regKey, "/v", v[0], "/t", "REG_SZ", "/d", v[1], "/f"); e != nil {
 			return e
@@ -90,7 +90,7 @@ func register(dest string) error {
 
 // Uses Windows' built-in WScript.Shell via inbox PowerShell, not an SDK.
 // Paths are passed as environment values, never interpolated into the script.
-const shortcutScript = `$ErrorActionPreference='Stop'; $w=New-Object -ComObject WScript.Shell; $target=Join-Path $env:RPV_INSTALL 'Offline_RPV_Player.exe'; $paths=@((Join-Path ([Environment]::GetFolderPath('Programs')) 'Offline RPV Player (1.0.0-beta.4).lnk')); if($env:RPV_DESKTOP -eq '1' -or $env:RPV_REMOVE -eq '1'){$paths+=Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'Offline RPV Player (1.0.0-beta.4).lnk'}; foreach($p in $paths){if(Test-Path -LiteralPath $p){$s=$w.CreateShortcut($p); if($s.TargetPath -ine $target){if($env:RPV_REMOVE -eq '1'){continue};throw 'Shortcut already exists for a different target'};if($env:RPV_REMOVE -eq '1'){Remove-Item -LiteralPath $p;continue}}elseif($env:RPV_REMOVE -eq '1'){continue};$s=$w.CreateShortcut($p);$s.TargetPath=$target;$s.WorkingDirectory=$env:RPV_INSTALL;$s.Description='Offline RPV Player';$s.Save()}`
+const shortcutScript = `$ErrorActionPreference='Stop'; $w=New-Object -ComObject WScript.Shell; $target=Join-Path $env:RPV_INSTALL 'Offline_RPV_Player.exe'; $paths=@((Join-Path ([Environment]::GetFolderPath('Programs')) 'Offline RPV Player (1.0.0).lnk')); if($env:RPV_DESKTOP -eq '1' -or $env:RPV_REMOVE -eq '1'){$paths+=Join-Path ([Environment]::GetFolderPath('DesktopDirectory')) 'Offline RPV Player (1.0.0).lnk'}; foreach($p in $paths){if(Test-Path -LiteralPath $p){$s=$w.CreateShortcut($p); if($s.TargetPath -ine $target){if($env:RPV_REMOVE -eq '1'){continue};throw 'Shortcut already exists for a different target'};if($env:RPV_REMOVE -eq '1'){Remove-Item -LiteralPath $p;continue}}elseif($env:RPV_REMOVE -eq '1'){continue};$s=$w.CreateShortcut($p);$s.TargetPath=$target;$s.WorkingDirectory=$env:RPV_INSTALL;$s.Description='Offline RPV Player';$s.Save()}`
 
 func shortcuts(dest string, desktop, remove bool) error {
 	c := hidden(systemExe(`WindowsPowerShell\v1.0\powershell.exe`), "-NoProfile", "-NonInteractive", "-Command", shortcutScript)
@@ -111,14 +111,14 @@ func shortcuts(dest string, desktop, remove bool) error {
 
 // A named mutex is held for the lifetime of the player launcher or removal.
 func acquire() (func(), error) {
-	n, _ := syscall.UTF16PtrFromString(`Local\OfflineRPVPlayer-1.0.0-beta.4-active`)
+	n, _ := syscall.UTF16PtrFromString(`Local\OfflineRPVPlayer-1.0.0-active`)
 	h, _, e := syscall.NewLazyDLL("kernel32.dll").NewProc("CreateMutexW").Call(0, 0, uintptr(unsafe.Pointer(n)))
 	if h == 0 {
 		return nil, e
 	}
 	if e == syscall.Errno(183) {
 		syscall.CloseHandle(syscall.Handle(h))
-		return nil, fmt.Errorf("Close the 1.0.0-beta.4 player and any export before continuing")
+		return nil, fmt.Errorf("Close the 1.0.0 player and any export before continuing")
 	}
 	return func() { syscall.CloseHandle(syscall.Handle(h)) }, nil
 }
